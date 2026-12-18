@@ -1,26 +1,299 @@
 {
   "version": 1,
   "models": [
-    { "n": 1, "name": "وحدة سكن أسطوانية", "file": "01-hab_cylinder.glb", "tag": "سكن", "source": "3dassets.dev CC0 AI" },
-    { "n": 2, "name": "وحدة سكن مغطاة بالتراب", "file": "02-hab_regolith.glb", "tag": "سكن", "source": "3dassets.dev CC0 AI" },
-    { "n": 3, "name": "قاعدة دائرية", "file": "03-q_base_large.glb", "tag": "سكن", "source": "Quaternius CC0" },
-    { "n": 4, "name": "مدخل مع غرفة غبار", "file": "04-airlock_vestibule.glb", "tag": "مدخل", "source": "3dassets.dev CC0 AI" },
-    { "n": 5, "name": "غرفة معادلة ضغط مدارية", "file": "05-airlock_station.glb", "tag": "مدخل", "source": "3dassets.dev CC0 AI" },
-    { "n": 6, "name": "وصلة", "file": "06-q_connector.glb", "tag": "مدخل", "source": "Quaternius CC0" },
-    { "n": 7, "name": "معمل كونتينر", "file": "07-lab_pod.glb", "tag": "معمل", "source": "3dassets.dev CC0 AI" },
-    { "n": 8, "name": "معمل مضغوط", "file": "08-lab_compact.glb", "tag": "معمل", "source": "3dassets.dev CC0 AI" },
-    { "n": 9, "name": "مبنى L", "file": "09-q_building_l.glb", "tag": "معمل", "source": "Quaternius CC0" },
-    { "n": 10, "name": "الصوبة الخام", "file": "10-greenhouse.glb", "tag": "صوبة", "source": "3dassets.dev CC0 AI" },
-    { "n": 11, "name": "قبة جيوديسية", "file": "11-q_dome.glb", "tag": "صوبة", "source": "Quaternius CC0" },
-    { "n": 12, "name": "منصة إطلاق وبرج كامل", "file": "12-pad_kit.glb", "tag": "منصة", "source": "تركيب من ٣ أجزاء 3dassets" },
-    { "n": 13, "name": "منصة إطلاق خفيفة", "file": "13-pad_light.glb", "tag": "منصة", "source": "تركيب من جزئين 3dassets" },
-    { "n": 14, "name": "كونسول تحكم", "file": "14-console_control.glb", "tag": "كونسول", "source": "3dassets.dev CC0 AI" },
-    { "n": 15, "name": "مكتب تحكم صغير", "file": "15-console_remote.glb", "tag": "كونسول", "source": "3dassets.dev CC0 AI" },
-    { "n": 16, "name": "صف ألواح ثابت", "file": "16-solar_row.glb", "tag": "ألواح", "source": "3dassets.dev CC0 AI" },
-    { "n": 17, "name": "لوح شمسي", "file": "17-q_solar.glb", "tag": "ألواح", "source": "Quaternius CC0" },
-    { "n": 18, "name": "صف ألواح متحرك", "file": "18-solar_track.glb", "tag": "ألواح", "source": "3dassets.dev CC0 AI" },
-    { "n": null, "name": "بدلة ACES — كاملة", "file": "aces_suit.glb", "tag": "بدلة", "source": "NASA ACES" },
-    { "n": null, "name": "بدلة ACES — مخففة", "file": "aces_suit_reduced.glb", "tag": "بدلة", "source": "NASA ACES" },
-    { "n": null, "name": "الصوبة الجاهزة لجودت", "file": "greenhouse_module.glb", "tag": "صوبة", "source": "3dassets.dev CC0 AI" }
+    {
+      "n": 1,
+      "name": "وحدة سكن أسطوانية",
+      "file": "01-hab_cylinder.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 2,
+      "name": "وحدة سكن مغطاة بالتراب",
+      "file": "02-hab_regolith.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 3,
+      "name": "قاعدة دائرية",
+      "file": "03-q_base_large.glb",
+      "tag": "سكن",
+      "source": "Quaternius CC0"
+    },
+    {
+      "n": 4,
+      "name": "مدخل مع غرفة غبار",
+      "file": "04-airlock_vestibule.glb",
+      "tag": "مدخل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 5,
+      "name": "غرفة معادلة ضغط مدارية",
+      "file": "05-airlock_station.glb",
+      "tag": "مدخل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 6,
+      "name": "وصلة",
+      "file": "06-q_connector.glb",
+      "tag": "مدخل",
+      "source": "Quaternius CC0"
+    },
+    {
+      "n": 7,
+      "name": "معمل كونتينر",
+      "file": "07-lab_pod.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 8,
+      "name": "معمل مضغوط",
+      "file": "08-lab_compact.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 9,
+      "name": "مبنى L",
+      "file": "09-q_building_l.glb",
+      "tag": "معمل",
+      "source": "Quaternius CC0"
+    },
+    {
+      "n": 10,
+      "name": "الصوبة الخام",
+      "file": "10-greenhouse.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 11,
+      "name": "قبة جيوديسية",
+      "file": "11-q_dome.glb",
+      "tag": "صوبة",
+      "source": "Quaternius CC0"
+    },
+    {
+      "n": 12,
+      "name": "منصة إطلاق وبرج كامل",
+      "file": "12-pad_kit.glb",
+      "tag": "منصة",
+      "source": "تركيب من ٣ أجزاء 3dassets"
+    },
+    {
+      "n": 13,
+      "name": "منصة إطلاق خفيفة",
+      "file": "13-pad_light.glb",
+      "tag": "منصة",
+      "source": "تركيب من جزئين 3dassets"
+    },
+    {
+      "n": 14,
+      "name": "كونسول تحكم",
+      "file": "14-console_control.glb",
+      "tag": "كونسول",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 15,
+      "name": "مكتب تحكم صغير",
+      "file": "15-console_remote.glb",
+      "tag": "كونسول",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 16,
+      "name": "صف ألواح ثابت",
+      "file": "16-solar_row.glb",
+      "tag": "ألواح",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 17,
+      "name": "لوح شمسي",
+      "file": "17-q_solar.glb",
+      "tag": "ألواح",
+      "source": "Quaternius CC0"
+    },
+    {
+      "n": 18,
+      "name": "صف ألواح متحرك",
+      "file": "18-solar_track.glb",
+      "tag": "ألواح",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": null,
+      "name": "بدلة ACES — كاملة",
+      "file": "aces_suit.glb",
+      "tag": "بدلة",
+      "source": "NASA ACES"
+    },
+    {
+      "n": null,
+      "name": "بدلة ACES — مخففة",
+      "file": "aces_suit_reduced.glb",
+      "tag": "بدلة",
+      "source": "NASA ACES"
+    },
+    {
+      "n": null,
+      "name": "الصوبة الجاهزة لجودت",
+      "file": "greenhouse_module.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 22,
+      "name": "مطرقة برأس مستدير",
+      "file": "22-hammer_ballpeen.glb",
+      "tag": "أداة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 23,
+      "name": "مطرقة صغيرة",
+      "file": "23-hammer_backing.glb",
+      "tag": "أداة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 24,
+      "name": "فأس تعدين",
+      "file": "24-hammer_pickaxe.glb",
+      "tag": "أداة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 25,
+      "name": "صينية زراعة",
+      "file": "25-gh_growtray.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 26,
+      "name": "رف زراعة ٣ أدوار",
+      "file": "26-gh_growrack.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 27,
+      "name": "شريط إضاءة LED",
+      "file": "27-gh_growbar.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 28,
+      "name": "أصيص بشجيرة",
+      "file": "28-gh_plantpot.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 29,
+      "name": "شتلة طماطم",
+      "file": "29-gh_seedling.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 30,
+      "name": "كوز ريّ",
+      "file": "30-gh_wateringcan.glb",
+      "tag": "صوبة",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 31,
+      "name": "ميكروسكوب ميداني",
+      "file": "31-lab_microscope.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 32,
+      "name": "حامل أنابيب عينات",
+      "file": "32-lab_tuberack.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 33,
+      "name": "طقم بيشرات",
+      "file": "33-lab_beakers.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 34,
+      "name": "طقم دورق",
+      "file": "34-lab_flasks.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 35,
+      "name": "سنترفيوج",
+      "file": "35-lab_centrifuge.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 36,
+      "name": "رصّة أطباق بتري",
+      "file": "36-lab_petridish.glb",
+      "tag": "معمل",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 37,
+      "name": "سرير فردي",
+      "file": "37-hab_bed.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 38,
+      "name": "كرسي",
+      "file": "38-hab_chair.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 39,
+      "name": "مكتب ١٦٠ سم",
+      "file": "39-hab_desk.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 40,
+      "name": "صندوق إمداد",
+      "file": "40-hab_crate.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 41,
+      "name": "دولاب معدات",
+      "file": "41-hab_locker.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 42,
+      "name": "أباجورة",
+      "file": "42-hab_lamp.glb",
+      "tag": "سكن",
+      "source": "3dassets.dev CC0 AI"
+    }
   ]
 }
