@@ -294,6 +294,90 @@
       "file": "42-hab_lamp.glb",
       "tag": "سكن",
       "source": "3dassets.dev CC0 AI"
+    },
+    {
+      "n": 43,
+      "name": "طماطم في قفص سلك",
+      "file": "43-tomato-caged.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 44,
+      "name": "شتلة طماطم صغيرة",
+      "file": "44-tomato-young.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 45,
+      "name": "نبات بطاطس",
+      "file": "45-potato-plant.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 46,
+      "name": "خزامى",
+      "file": "46-lavender.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 47,
+      "name": "سرخس",
+      "file": "47-fern.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 48,
+      "name": "صف أقحوان",
+      "file": "48-marigold-row.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 49,
+      "name": "أصص مشتل بشتلات",
+      "file": "49-seedling-pots.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 50,
+      "name": "صندوق بصل أخضر",
+      "file": "50-onion-planter.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 51,
+      "name": "نبات منزلي في أصيص",
+      "file": "51-potted-houseplant.glb",
+      "tag": "سكن",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 52,
+      "name": "نبتة قرع زاحفة",
+      "file": "52-pumpkin-vine.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 53,
+      "name": "مونستيرا",
+      "file": "53-monstera.glb",
+      "tag": "سكن",
+      "source": "tevy.dev CC0"
+    },
+    {
+      "n": 54,
+      "name": "حوض تربة محروث",
+      "file": "54-vegetable-bed.glb",
+      "tag": "صوبة",
+      "source": "tevy.dev CC0"
     }
   ]
 }
